@@ -1,0 +1,11 @@
+{
+    "css.lint.unknownProperties": "ignore",
+    "css.lint.unknownAtRules": "ignore",
+    "javascript.validate.enable": false,
+    "files.associations": {
+        "*.html": "jinja-html"
+    },
+    "[jinja-html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    }
+}
